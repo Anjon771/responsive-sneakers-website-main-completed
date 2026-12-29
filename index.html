@@ -1,41 +1,28 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
-
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css">
-
-      <!--=============== SWIPER CSS ===============-->
-      <link rel="stylesheet" href="">
-
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Responsive sneakers website - Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME ====================-->
-         <section class="home">
-            
-         </section>
-      </main>    
-
-      <!--=============== SWIPER JS ===============-->
-      <script src=""></script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sneakers | Walk in them</title>
+<meta name="description" content="Walk a pair of sneakers along a street, a court and a night road, one foot at a time.">
+<link rel="icon" href="img/red.webp">
+<link rel="preload" href="fonts/head.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="world" id="world" aria-hidden="true">
+  <i class="zone z0" style="--a:-4;--n:20"></i><i class="zone z1" style="--a:16;--n:16"></i><i class="zone z2" style="--a:32;--n:28"></i>
+  <i class="lamp" style="--a:4"></i><i class="lamp" style="--a:8.6"></i><i class="lamp" style="--a:13.2"></i><i class="hoop" style="--a:19"></i><i class="hoop flip" style="--a:30"></i><i class="ball" style="--a:25.6"></i>
+  <i class="tw" style="--a:33;height:40%;width:calc(var(--s)*1)"></i><i class="tw" style="--a:34.4;height:58%;width:calc(var(--s)*0.8)"></i><i class="tw" style="--a:36;height:34%;width:calc(var(--s)*1.3)"></i><i class="tw" style="--a:38;height:66%;width:calc(var(--s)*0.9)"></i><i class="tw" style="--a:39.6;height:46%;width:calc(var(--s)*1.1)"></i><i class="tw" style="--a:41.4;height:30%;width:calc(var(--s)*1.2)"></i><i class="tw" style="--a:43.4;height:60%;width:calc(var(--s)*0.8)"></i><i class="tw" style="--a:45;height:42%;width:calc(var(--s)*1.4)"></i><i class="tw" style="--a:47.4;height:54%;width:calc(var(--s)*1)"></i>
+  <div class="post" style="--a:6.4"><b>Clay suede</b><p>$220. Brush it dry, never wet.</p></div><div class="post" style="--a:11"><b>Gum sole</b><p>Grips wet stone, keeps quiet on wood.</p></div><div class="post" style="--a:22"><b>Court red</b><p>$160. High collar, so your ankle stays where it belongs.</p></div><div class="post" style="--a:27"><b>Laces</b><p>Leave the top hole empty for walking. Use it for playing.</p></div><div class="post" style="--a:35.2"><b>The bright one</b><p>$310. The sole lights up when you land.</p></div><div class="post" style="--a:40.4"><b>Battery</b><p>Charge it overnight and it lasts about four hours of steps.</p></div>
+  <p class="paint" style="--a:2">Walk with me</p><p class="paint" style="--a:10">Soft suede</p><p class="paint" style="--a:20">Squeaky floor</p><p class="paint" style="--a:29">High collar</p><p class="paint" style="--a:37">Lights on</p><p class="paint" style="--a:45">Nearly home</p>
+  <div class="foot far" id="fb"><img src="img/suede.webp" alt=""></div><div class="foot" id="fa"><img src="img/suede.webp" alt=""></div>
+</div>
+<header><h1>Sneakers</h1><p class="steps"><b id="n">0</b> steps</p><nav id="jump" aria-label="Jump to"><button type="button" data-to="0">Street</button><button type="button" data-to="16">Court</button><button type="button" data-to="33">Night</button></nav></header>
+<div class="pads"><button type="button" id="L">Left</button><p id="tip">Press Left, then Right. The arrow keys work too, or just scroll.</p><button type="button" id="R">Right</button></div>
+<section class="end" id="end" aria-label="Choose a pair" inert><h2>Which pair are you taking home?</h2><div class="pairs" id="pairs"><button type="button" data-n="Clay suede" data-p="220" aria-pressed="false"><img src="img/suede.webp" alt="" width="400" height="300"><b>Clay suede</b><span>$220</span></button><button type="button" data-n="Court red" data-p="160" aria-pressed="false"><img src="img/red.webp" alt="" width="400" height="300"><b>Court red</b><span>$160</span></button><button type="button" data-n="The bright one" data-p="310" aria-pressed="false"><img src="img/light.webp" alt="" width="400" height="300"><b>The bright one</b><span>$310</span></button></div>
+<div class="buy"><label>Size <select id="size"><option>36</option><option>37</option><option>38</option><option>39</option><option>40</option><option>41</option><option selected>42</option><option>43</option><option>44</option><option>45</option><option>46</option></select></label><button type="button" id="box" disabled>Pick a pair</button><button type="button" id="again" class="alt">Walk back</button></div><p><a href="https://github.com/Anjon771">Redesigned by Anjon</a></p></section>
+<p class="sr" id="say" role="status"></p>
+<script src="script.js"></script>
+</body>
 </html>
