@@ -1,28 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sneakers | Walk in them</title>
-<meta name="description" content="Walk a pair of sneakers along a street, a court and a night road, one foot at a time.">
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sneakers | Three good pairs</title>
+<meta name="description" content="A sneaker shop page with three pairs that slide past as you scroll, sizes and a basket.">
 <link rel="icon" href="img/red.webp">
-<link rel="preload" href="fonts/head.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="world" id="world" aria-hidden="true">
-  <i class="zone z0" style="--a:-4;--n:20"></i><i class="zone z1" style="--a:16;--n:16"></i><i class="zone z2" style="--a:32;--n:28"></i>
-  <i class="lamp" style="--a:4"></i><i class="lamp" style="--a:8.6"></i><i class="lamp" style="--a:13.2"></i><i class="hoop" style="--a:19"></i><i class="hoop flip" style="--a:30"></i><i class="ball" style="--a:25.6"></i>
-  <i class="tw" style="--a:33;height:40%;width:calc(var(--s)*1)"></i><i class="tw" style="--a:34.4;height:58%;width:calc(var(--s)*0.8)"></i><i class="tw" style="--a:36;height:34%;width:calc(var(--s)*1.3)"></i><i class="tw" style="--a:38;height:66%;width:calc(var(--s)*0.9)"></i><i class="tw" style="--a:39.6;height:46%;width:calc(var(--s)*1.1)"></i><i class="tw" style="--a:41.4;height:30%;width:calc(var(--s)*1.2)"></i><i class="tw" style="--a:43.4;height:60%;width:calc(var(--s)*0.8)"></i><i class="tw" style="--a:45;height:42%;width:calc(var(--s)*1.4)"></i><i class="tw" style="--a:47.4;height:54%;width:calc(var(--s)*1)"></i>
-  <div class="post" style="--a:6.4"><b>Clay suede</b><p>$220. Brush it dry, never wet.</p></div><div class="post" style="--a:11"><b>Gum sole</b><p>Grips wet stone, keeps quiet on wood.</p></div><div class="post" style="--a:22"><b>Court red</b><p>$160. High collar, so your ankle stays where it belongs.</p></div><div class="post" style="--a:27"><b>Laces</b><p>Leave the top hole empty for walking. Use it for playing.</p></div><div class="post" style="--a:35.2"><b>The bright one</b><p>$310. The sole lights up when you land.</p></div><div class="post" style="--a:40.4"><b>Battery</b><p>Charge it overnight and it lasts about four hours of steps.</p></div>
-  <p class="paint" style="--a:2">Walk with me</p><p class="paint" style="--a:10">Soft suede</p><p class="paint" style="--a:20">Squeaky floor</p><p class="paint" style="--a:29">High collar</p><p class="paint" style="--a:37">Lights on</p><p class="paint" style="--a:45">Nearly home</p>
-  <div class="foot far" id="fb"><img src="img/suede.webp" alt=""></div><div class="foot" id="fa"><img src="img/suede.webp" alt=""></div>
-</div>
-<header><h1>Sneakers</h1><p class="steps"><b id="n">0</b> steps</p><nav id="jump" aria-label="Jump to"><button type="button" data-to="0">Street</button><button type="button" data-to="16">Court</button><button type="button" data-to="33">Night</button></nav></header>
-<div class="pads"><button type="button" id="L">Left</button><p id="tip">Press Left, then Right. The arrow keys work too, or just scroll.</p><button type="button" id="R">Right</button></div>
-<section class="end" id="end" aria-label="Choose a pair" inert><h2>Which pair are you taking home?</h2><div class="pairs" id="pairs"><button type="button" data-n="Clay suede" data-p="220" aria-pressed="false"><img src="img/suede.webp" alt="" width="400" height="300"><b>Clay suede</b><span>$220</span></button><button type="button" data-n="Court red" data-p="160" aria-pressed="false"><img src="img/red.webp" alt="" width="400" height="300"><b>Court red</b><span>$160</span></button><button type="button" data-n="The bright one" data-p="310" aria-pressed="false"><img src="img/light.webp" alt="" width="400" height="300"><b>The bright one</b><span>$310</span></button></div>
-<div class="buy"><label>Size <select id="size"><option>36</option><option>37</option><option>38</option><option>39</option><option>40</option><option>41</option><option selected>42</option><option>43</option><option>44</option><option>45</option><option>46</option></select></label><button type="button" id="box" disabled>Pick a pair</button><button type="button" id="again" class="alt">Walk back</button></div><p><a href="https://github.com/Anjon771">Redesigned by Anjon</a></p></section>
-<p class="sr" id="say" role="status"></p>
-<script src="script.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Sneakers</a>
+  <nav aria-label="Main"><a href="#make">The pairs</a><a href="#menu">Shop</a><a href="#about">Care</a><a href="#find">Sizes</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="slab" aria-hidden="true"></div>
+  <h1><span><i>Go the</i></span> <span><i>long way</i></span></h1>
+  <div class="prod"><img src="img/red.webp" alt="A red high-top sneaker with a white sole" width="1200" height="792"></div>
+  <div class="say"><p>Three pairs. One soft, one quick, and one that glows in the dark.</p><a class="btn" href="#menu">Find your size</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><img src="img/suede.webp" alt="" width="1200" height="790" loading="lazy"><img src="img/red.webp" alt="" width="1200" height="792" loading="lazy"><img src="img/light.webp" alt="" width="1200" height="1056" loading="lazy"></div>
+  <div><h2>Pick your pair</h2><ol id="steps">
+    <li><h3>Clay suede</h3><p>Brown suede on a gum sole. Looks better in the second year than the first.</p></li>
+    <li><h3>Court red</h3><p>High collar, wide base. Made for stopping suddenly.</p></li>
+    <li><h3>The bright one</h3><p>Lights in the sole and a strap on top. People will ask.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Shop</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Keep them out of the machine</h2><p class="rise">Brush the dry dirt off first. Then a little soap, a soft brush, and paper inside while they dry.</p><p class="rise">Suede never gets wet on purpose. If it happens, let it dry alone and brush it back up.</p></div>
+  <div class="pic2 rise"><img src="img/suede2.webp" alt="Brown suede high-top sneaker" width="900" height="593" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/red2.webp" alt="Red high-top sneaker seen from the other side" width="900" height="594" loading="lazy"></div>
+  <div><h2 class="rise">Buy them in the evening</h2><p class="rise">Your feet are bigger after a day of walking. Measure then, and leave a thumb of space at the front.</p><p class="rise"><a class="btn" href="#menu">Back to the shop</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(17.4vw,290px)"><span style="--i:0">S</span><span style="--i:1">n</span><span style="--i:2">e</span><span style="--i:3">a</span><span style="--i:4">k</span><span style="--i:5">e</span><span style="--i:6">r</span><span style="--i:7">s</span></p><div class="wrap foot"><p>Tie them properly this time.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
 </body>
 </html>
